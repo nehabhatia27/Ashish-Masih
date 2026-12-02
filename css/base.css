@@ -97,6 +97,8 @@ p { color: var(--ink-soft); }
   margin-bottom: var(--space-sm);
 }
 .section-dark .eyebrow { color: var(--accent-2); }
+/* an eyebrow placed inside an h1 keeps the body type, not the heading's */
+h1 .eyebrow { font-family: var(--font-body); line-height: 1.7; }
 
 .dek {
   font-family: var(--font-display);
