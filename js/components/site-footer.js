@@ -41,7 +41,7 @@ class SiteFooter extends HTMLElement {
           <div class="top">
             <div>
               <div class="brand">Ashish Masih</div>
-              <p class="tagline">Drummer, educator and performer based in Delhi NCR — teaching in person in South Delhi, Noida and Gurgaon and online anywhere in India, and available for gigs across India &amp; internationally.</p>
+              <p class="tagline">Drummer, educator and performer based in Delhi NCR — teaching in person in South Delhi and parts of Noida and Gurgaon, and online anywhere in India, and available for gigs across India &amp; internationally.</p>
             </div>
             <div class="cols">
               <div class="col">

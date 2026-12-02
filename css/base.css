@@ -541,6 +541,7 @@ gallery-grid[layout="masonry"] > media-placeholder { margin-bottom: var(--space-
   .journey-head { padding-top: var(--space-xl); }
   .way, .way-a { min-height: 0; padding-top: 4.6rem; }
   .way-a { min-height: 300px; }
+  .way-b { padding-top: 6.2rem; } /* its chip can wrap to two lines on a phone */
   .proof-grid { grid-template-columns: repeat(2, 1fr); gap: var(--space-xs); }
   .big-links a { font-size: clamp(1.5rem, 7vw, 2rem); }
   .hero-shade-teach { background: linear-gradient(180deg, rgba(23,19,16,.35) 0%, rgba(23,19,16,0) 20%, rgba(23,19,16,.2) 45%, rgba(23,19,16,.88) 100%); }
